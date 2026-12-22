@@ -10,7 +10,7 @@ Last updated 2026-12-22
 
 ### What the app uses
 
-Mint Grid keeps your albums, slot names, want list and any photos you add, so it can show which slots are still missing. All of it stays on your device. The developer does not receive it, and the app has no account, ads, analytics or tracking.
+Mint Grid keeps your albums, slot names, want list and any photos you add, so it can show which slots are still missing. All of it stays on your device and in your own device backup. The developer does not receive it, and the app has no account, ads, analytics or tracking.
 
 The app asks for no permissions. To add a photo you use Apple’s photo picker, and the app receives only the pictures you pick. It keeps a smaller copy without the location and camera details of the original.
 
