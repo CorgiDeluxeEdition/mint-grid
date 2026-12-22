@@ -1,0 +1,35 @@
+# Mint Grid
+
+**[View Privacy Policy](https://corgideluxeedition.github.io/mint-grid/privacy.html)** · **[Get Support](https://corgideluxeedition.github.io/mint-grid/)**
+
+## Privacy policy
+
+Mint Grid
+
+Last updated 2026-12-22
+
+### What the app uses
+
+Mint Grid keeps your albums, slot names, want list and any photos you add, so it can show which slots are still missing. All of it stays on your device. The developer does not receive it, and the app has no account, ads, analytics or tracking.
+
+The app asks for no permissions. To add a photo you use Apple’s photo picker, and the app receives only the pictures you pick. It keeps a smaller copy without the location and camera details of the original.
+
+### Sharing and services
+
+A backup file, a text list or a spreadsheet leaves the app only when you save or share it, and goes where you choose. There is no sync. Apple handles the one-time Full Access purchase and Restore Purchases under Apple’s own privacy policy.
+
+Your device’s own backup, such as iCloud Backup, may include the app’s data according to your Apple settings.
+
+### Keeping and deleting data
+
+Data is kept until you delete it. You can remove a photo, a slot or an album, or use Delete all saved data in About &amp; Privacy. Deleting the app also removes its data. Copies you saved elsewhere are yours to delete.
+
+### This website and support
+
+GitHub Pages hosts these pages and logs visitors’ IP addresses for security. This site adds no analytics or advertising cookies. Opening a public issue shares your GitHub username and your message with the developer and other visitors. Posts can remain visible after an issue is closed. You can edit or remove your own comments where GitHub permits. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+
+We use issue reports to answer questions and troubleshoot the app. Any changes to this policy will appear on this page with an updated date.
+
+### Contact
+
+[GitHub Issues](https://github.com/CorgiDeluxeEdition/mint-grid/issues) is public. You need a GitHub account to post. Leave out private content, screenshots, receipts and personal details.
